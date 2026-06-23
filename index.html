@@ -2,14 +2,43 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Patchlevel4</title>
     <style>
-        body { font-family: sans-serif; text-align: center; padding-top: 100px; background-color: #f4f4f9; }
+        body { 
+            font-family: sans-serif; 
+            text-align: center; 
+            padding-top: 100px; 
+            background-color: #f4f4f9; 
+        }
         h1 { color: #333; }
+        
+        /* This keeps the checkbox and text perfectly centered together */
+        .checkbox-container {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 20px;
+            font-size: 1.1rem;
+            cursor: pointer;
+        }
+        .checkbox-container input {
+            transform: scale(1.2); /* Makes the checkbox a little easier to click */
+            cursor: pointer;
+        }
     </style>
 </head>
 <body>
+
     <h1>Welcome to patchlevel4.net</h1>
     <p>The site is successfully hosted on GitHub Pages!</p>
+
+    <!-- The new Mike checkbox section -->
+    <label class="checkbox-container">
+        <input type="checkbox" id="mikeCheckbox">
+        <span>If your name is Mike, please check here :)</span>
+    </label>
+
 </body>
 </html>
